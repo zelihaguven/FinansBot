@@ -2,9 +2,6 @@
 
 **FinansBot**, bireysel yatırımcıların bilinçli kararlar almasına yardımcı olmak için geliştirilmiş modern bir finans analiz platformudur. Gerçek zamanlı veriler, yapay zeka destekli tahminler ve piyasa duyarlılık analizleriyle yatırım deneyimini kolaylaştırır.
 
-🌐 **Canlı Web Sitesi:**  
-👉 [https://vpbclczy.manus.space](https://vpbclczy.manus.space)
-
 ---
 
 ## 🎯 Amaç

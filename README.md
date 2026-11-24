@@ -1,3 +1,5 @@
+> **This project moved to [business-ops-tools/FinansBot](https://github.com/zelihaguven/business-ops-tools/tree/main/FinansBot).** This repository is archived and read-only. New work happens in the new location, which keeps the full commit history.
+
 # 🚀 FinansBot
 
 **FinansBot**, bireysel yatırımcıların bilinçli kararlar almasına yardımcı olmak için geliştirilmiş modern bir finans analiz platformudur. Gerçek zamanlı veriler, yapay zeka destekli tahminler ve piyasa duyarlılık analizleriyle yatırım deneyimini kolaylaştırır.
